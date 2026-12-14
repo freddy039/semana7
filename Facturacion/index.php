@@ -1,0 +1,1 @@
+<?php require 'cabecera.php'; ?><h1>Sistema de Facturación Aliabay</h1><p>Gestión de clientes, productos y facturas.</p><a class="btn" href="clientes.php">Clientes</a> <a class="btn" href="productos.php">Productos</a> <a class="btn" href="nueva_factura.php">Nueva factura</a></main></body></html>
